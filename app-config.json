@@ -2,7 +2,7 @@
   "schemaVersion": 2,
 
   "maintenance": {
-    "active": true,
+    "active": false,
     "startAt": "2026-12-29 14:00",
     "endAt":   "2026-12-29 18:00",
     "ongoing": {
